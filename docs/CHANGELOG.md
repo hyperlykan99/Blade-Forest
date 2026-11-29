@@ -2,6 +2,11 @@
 
 Newest first. Place versions refer to Roblox saved versions.
 
+## 2026-11-29 — M1-A preparation (no Studio changes)
+- Downloaded the three free KayKit packs from kaylousberg.itch.io on the MSI laptop. Archives and all 2,580 files match the vault SHA-256 records. CC0 licence verified.
+- Built and validated `BF_StyleA_Forest` (44), `BF_StyleA_Village` (36), `BF_StyleA_Resources` (10) GLBs with `tools/makeover/build_m1a.py`.
+- Upload blocked: the upload folder is not approved in Studio MCP Permissions. 0 of 3 uploaded, no asset IDs, no integration. Dev place unchanged at v115.
+
 ## 2026-11-23 — Claude: issue #1 M0 baseline + M1 Timber Haven slice (private dev v113)
 - New `ServerStorage.HavenMakeover`: terrain lawn and meadow patches, earth/rut paths, cobbled plazas and pads, Ranger Wren (Trail Guide) NPC, custom station prompts.
 - New `StarterPlayerScripts.HavenStationCards`: premium station interaction card with a fallback to the default prompt.

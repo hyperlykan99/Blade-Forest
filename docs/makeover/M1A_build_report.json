@@ -1,0 +1,1307 @@
+[
+ {
+  "package": "BF_StyleA_Forest",
+  "file": "BF_StyleA_Forest.glb",
+  "bytes": 880632,
+  "sha256": "bc00e733c807a2d4c3daa9e4e3f2713da0c649a03a3bbcaabb1b9b0b357e502c",
+  "meshes": 44,
+  "triangles": 23304,
+  "texture": "forest_texture.png",
+  "texture_px": [
+   1024,
+   1024
+  ],
+  "members": [
+   {
+    "short_id": "a4a3072d5e20",
+    "node": "Tree_1_A_Color1",
+    "group": "tree",
+    "triangles": 530,
+    "parts": 1,
+    "size_m": [
+     3.181,
+     4.161,
+     3.251
+    ],
+    "base_y_m": -0.261,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_A_Color1.gltf"
+   },
+   {
+    "short_id": "f33c03e79d74",
+    "node": "Tree_1_B_Color1",
+    "group": "tree",
+    "triangles": 636,
+    "parts": 1,
+    "size_m": [
+     4.007,
+     4.93,
+     3.445
+    ],
+    "base_y_m": -0.341,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_B_Color1.gltf"
+   },
+   {
+    "short_id": "9816a7916fbf",
+    "node": "Tree_1_C_Color1",
+    "group": "tree",
+    "triangles": 1364,
+    "parts": 1,
+    "size_m": [
+     6.691,
+     7.814,
+     5.753
+    ],
+    "base_y_m": -0.392,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_1_C_Color1.gltf"
+   },
+   {
+    "short_id": "f33e293a089d",
+    "node": "Tree_2_A_Color1",
+    "group": "tree",
+    "triangles": 336,
+    "parts": 1,
+    "size_m": [
+     2.6,
+     4.675,
+     2.0
+    ],
+    "base_y_m": -0.374,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_A_Color1.gltf"
+   },
+   {
+    "short_id": "33a129558004",
+    "node": "Tree_2_B_Color1",
+    "group": "tree",
+    "triangles": 492,
+    "parts": 1,
+    "size_m": [
+     3.7,
+     6.042,
+     2.1
+    ],
+    "base_y_m": -0.345,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_B_Color1.gltf"
+   },
+   {
+    "short_id": "ad470c400603",
+    "node": "Tree_2_C_Color1",
+    "group": "tree",
+    "triangles": 648,
+    "parts": 1,
+    "size_m": [
+     4.6,
+     6.92,
+     3.4
+    ],
+    "base_y_m": -0.393,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_C_Color1.gltf"
+   },
+   {
+    "short_id": "a3af7ca0a683",
+    "node": "Tree_2_D_Color1",
+    "group": "tree",
+    "triangles": 1428,
+    "parts": 1,
+    "size_m": [
+     4.74,
+     8.088,
+     4.034
+    ],
+    "base_y_m": -0.393,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_D_Color1.gltf"
+   },
+   {
+    "short_id": "e2a97ef2677e",
+    "node": "Tree_2_E_Color1",
+    "group": "tree",
+    "triangles": 1560,
+    "parts": 1,
+    "size_m": [
+     6.051,
+     8.792,
+     5.677
+    ],
+    "base_y_m": -0.436,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_2_E_Color1.gltf"
+   },
+   {
+    "short_id": "1b2b2e90e499",
+    "node": "Tree_3_A_Color1",
+    "group": "tree",
+    "triangles": 978,
+    "parts": 1,
+    "size_m": [
+     3.093,
+     3.507,
+     3.093
+    ],
+    "base_y_m": -0.261,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_A_Color1.gltf"
+   },
+   {
+    "short_id": "3497da7d34ce",
+    "node": "Tree_3_B_Color1",
+    "group": "tree",
+    "triangles": 988,
+    "parts": 1,
+    "size_m": [
+     4.129,
+     4.353,
+     4.129
+    ],
+    "base_y_m": -0.341,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_B_Color1.gltf"
+   },
+   {
+    "short_id": "68788efa6539",
+    "node": "Tree_3_C_Color1",
+    "group": "tree",
+    "triangles": 2228,
+    "parts": 1,
+    "size_m": [
+     5.632,
+     5.792,
+     4.625
+    ],
+    "base_y_m": -0.392,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_3_C_Color1.gltf"
+   },
+   {
+    "short_id": "5eb7d2c7028c",
+    "node": "Tree_4_A_Color1",
+    "group": "tree",
+    "triangles": 404,
+    "parts": 1,
+    "size_m": [
+     2.007,
+     5.274,
+     2.004
+    ],
+    "base_y_m": -0.342,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_A_Color1.gltf"
+   },
+   {
+    "short_id": "bbb5f1c9ea87",
+    "node": "Tree_4_B_Color1",
+    "group": "tree",
+    "triangles": 522,
+    "parts": 1,
+    "size_m": [
+     2.574,
+     6.943,
+     2.27
+    ],
+    "base_y_m": -0.376,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_B_Color1.gltf"
+   },
+   {
+    "short_id": "7c3b2ff53503",
+    "node": "Tree_4_C_Color1",
+    "group": "tree",
+    "triangles": 982,
+    "parts": 1,
+    "size_m": [
+     3.735,
+     10.774,
+     2.869
+    ],
+    "base_y_m": -0.357,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_4_C_Color1.gltf"
+   },
+   {
+    "short_id": "c90a41e78cf4",
+    "node": "Tree_Bare_1_A_Color1",
+    "group": "bare",
+    "triangles": 324,
+    "parts": 1,
+    "size_m": [
+     1.129,
+     2.857,
+     1.034
+    ],
+    "base_y_m": -0.261,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_1_A_Color1.gltf"
+   },
+   {
+    "short_id": "67c7aaddf7f5",
+    "node": "Tree_Bare_1_B_Color1",
+    "group": "bare",
+    "triangles": 332,
+    "parts": 1,
+    "size_m": [
+     1.965,
+     3.251,
+     1.451
+    ],
+    "base_y_m": -0.341,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_1_B_Color1.gltf"
+   },
+   {
+    "short_id": "0741ee6c2489",
+    "node": "Tree_Bare_1_C_Color1",
+    "group": "bare",
+    "triangles": 936,
+    "parts": 1,
+    "size_m": [
+     3.737,
+     5.255,
+     2.074
+    ],
+    "base_y_m": -0.392,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_1_C_Color1.gltf"
+   },
+   {
+    "short_id": "e55cbdd064c4",
+    "node": "Tree_Bare_2_A_Color1",
+    "group": "bare",
+    "triangles": 404,
+    "parts": 1,
+    "size_m": [
+     1.196,
+     3.843,
+     0.6
+    ],
+    "base_y_m": -0.358,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_2_A_Color1.gltf"
+   },
+   {
+    "short_id": "4486ca8127ac",
+    "node": "Tree_Bare_2_B_Color1",
+    "group": "bare",
+    "triangles": 448,
+    "parts": 1,
+    "size_m": [
+     1.788,
+     5.542,
+     0.664
+    ],
+    "base_y_m": -0.359,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_2_B_Color1.gltf"
+   },
+   {
+    "short_id": "c54c14a3589d",
+    "node": "Tree_Bare_2_C_Color1",
+    "group": "bare",
+    "triangles": 634,
+    "parts": 1,
+    "size_m": [
+     1.578,
+     7.614,
+     1.104
+    ],
+    "base_y_m": -0.463,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Tree_Bare_2_C_Color1.gltf"
+   },
+   {
+    "short_id": "208520ceed31",
+    "node": "Bush_1_E_Color1",
+    "group": "bush",
+    "triangles": 552,
+    "parts": 1,
+    "size_m": [
+     1.575,
+     0.808,
+     1.317
+    ],
+    "base_y_m": -0.012,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_1_E_Color1.gltf"
+   },
+   {
+    "short_id": "86df089c5ede",
+    "node": "Bush_3_A_Color1",
+    "group": "bush",
+    "triangles": 208,
+    "parts": 1,
+    "size_m": [
+     1.033,
+     0.485,
+     1.033
+    ],
+    "base_y_m": -0.025,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_3_A_Color1.gltf"
+   },
+   {
+    "short_id": "1b3ab9620be2",
+    "node": "Bush_1_C_Color1",
+    "group": "bush",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     1.204,
+     0.807,
+     1.204
+    ],
+    "base_y_m": -0.011,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_1_C_Color1.gltf"
+   },
+   {
+    "short_id": "bf2e7deb1c3e",
+    "node": "Bush_2_C_Color1",
+    "group": "bush",
+    "triangles": 108,
+    "parts": 1,
+    "size_m": [
+     1.32,
+     1.32,
+     1.32
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_C_Color1.gltf"
+   },
+   {
+    "short_id": "c3bb3accec3e",
+    "node": "Bush_2_E_Color1",
+    "group": "bush",
+    "triangles": 476,
+    "parts": 1,
+    "size_m": [
+     2.348,
+     1.332,
+     2.006
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_2_E_Color1.gltf"
+   },
+   {
+    "short_id": "183cc716bb8f",
+    "node": "Bush_3_C_Color1",
+    "group": "bush",
+    "triangles": 272,
+    "parts": 1,
+    "size_m": [
+     2.49,
+     1.151,
+     2.49
+    ],
+    "base_y_m": -0.027,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_3_C_Color1.gltf"
+   },
+   {
+    "short_id": "c46afb9b93fa",
+    "node": "Bush_4_C_Color1",
+    "group": "bush",
+    "triangles": 108,
+    "parts": 1,
+    "size_m": [
+     1.581,
+     1.302,
+     1.581
+    ],
+    "base_y_m": -0.006,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_C_Color1.gltf"
+   },
+   {
+    "short_id": "0e186e9ff5f9",
+    "node": "Bush_4_E_Color1",
+    "group": "bush",
+    "triangles": 284,
+    "parts": 1,
+    "size_m": [
+     2.696,
+     1.302,
+     2.279
+    ],
+    "base_y_m": -0.006,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Bush_4_E_Color1.gltf"
+   },
+   {
+    "short_id": "4f163642914e",
+    "node": "Rock_1_J_Color1",
+    "group": "rock",
+    "triangles": 521,
+    "parts": 1,
+    "size_m": [
+     3.391,
+     3.356,
+     3.757
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_J_Color1.gltf"
+   },
+   {
+    "short_id": "4337604abbf0",
+    "node": "Rock_3_K_Color1",
+    "group": "rock",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     2.608,
+     2.223,
+     2.59
+    ],
+    "base_y_m": -1.009,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_K_Color1.gltf"
+   },
+   {
+    "short_id": "5d3ca5ae6731",
+    "node": "Rock_1_K_Color1",
+    "group": "rock",
+    "triangles": 529,
+    "parts": 1,
+    "size_m": [
+     3.689,
+     3.648,
+     3.13
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_K_Color1.gltf"
+   },
+   {
+    "short_id": "692ae3b59e8d",
+    "node": "Rock_1_M_Color1",
+    "group": "rock",
+    "triangles": 528,
+    "parts": 1,
+    "size_m": [
+     3.905,
+     3.516,
+     2.711
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_M_Color1.gltf"
+   },
+   {
+    "short_id": "f930b914202a",
+    "node": "Rock_1_N_Color1",
+    "group": "rock",
+    "triangles": 355,
+    "parts": 1,
+    "size_m": [
+     2.305,
+     4.498,
+     2.243
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_N_Color1.gltf"
+   },
+   {
+    "short_id": "ef36cd2b0640",
+    "node": "Rock_1_P_Color1",
+    "group": "rock",
+    "triangles": 405,
+    "parts": 1,
+    "size_m": [
+     2.208,
+     4.006,
+     1.838
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_1_P_Color1.gltf"
+   },
+   {
+    "short_id": "742829d5f500",
+    "node": "Rock_2_E_Color1",
+    "group": "rock",
+    "triangles": 438,
+    "parts": 1,
+    "size_m": [
+     3.168,
+     2.862,
+     3.307
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_2_E_Color1.gltf"
+   },
+   {
+    "short_id": "f3a25ee66e34",
+    "node": "Rock_2_G_Color1",
+    "group": "rock",
+    "triangles": 488,
+    "parts": 1,
+    "size_m": [
+     3.093,
+     3.196,
+     3.729
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_2_G_Color1.gltf"
+   },
+   {
+    "short_id": "91fe1a879ac2",
+    "node": "Rock_3_B_Color1",
+    "group": "rock",
+    "triangles": 84,
+    "parts": 1,
+    "size_m": [
+     0.819,
+     1.028,
+     0.847
+    ],
+    "base_y_m": -0.526,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_B_Color1.gltf"
+   },
+   {
+    "short_id": "8a4871791242",
+    "node": "Rock_3_G_Color1",
+    "group": "rock",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     1.862,
+     2.0,
+     1.734
+    ],
+    "base_y_m": -0.873,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_G_Color1.gltf"
+   },
+   {
+    "short_id": "f8ae61af31d8",
+    "node": "Rock_3_M_Color1",
+    "group": "rock",
+    "triangles": 320,
+    "parts": 1,
+    "size_m": [
+     3.434,
+     3.6,
+     2.809
+    ],
+    "base_y_m": -1.636,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_M_Color1.gltf"
+   },
+   {
+    "short_id": "ed84dd3a75d9",
+    "node": "Rock_3_Q_Color1",
+    "group": "rock",
+    "triangles": 320,
+    "parts": 1,
+    "size_m": [
+     4.65,
+     3.717,
+     4.478
+    ],
+    "base_y_m": -1.624,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Rock_3_Q_Color1.gltf"
+   },
+   {
+    "short_id": "4f284dccfda5",
+    "node": "Grass_2_C_Singlesided_Color1",
+    "group": "grass",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     0.872,
+     0.934,
+     0.738
+    ],
+    "base_y_m": -0.046,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_2_C_Singlesided_Color1.gltf"
+   },
+   {
+    "short_id": "ace95c72bb91",
+    "node": "Grass_1_C_Singlesided_Color1",
+    "group": "grass",
+    "triangles": 126,
+    "parts": 1,
+    "size_m": [
+     0.734,
+     0.58,
+     0.725
+    ],
+    "base_y_m": -0.034,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_1_C_Singlesided_Color1.gltf"
+   },
+   {
+    "short_id": "a58e4c82ac12",
+    "node": "Grass_1_D_Singlesided_Color1",
+    "group": "grass",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     1.042,
+     0.584,
+     1.186
+    ],
+    "base_y_m": -0.037,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_1_D_Singlesided_Color1.gltf"
+   },
+   {
+    "short_id": "515521f2cd25",
+    "node": "Grass_2_D_Singlesided_Color1",
+    "group": "grass",
+    "triangles": 168,
+    "parts": 1,
+    "size_m": [
+     1.083,
+     0.934,
+     1.343
+    ],
+    "base_y_m": -0.046,
+    "source": "KayKit-Forest-Nature-Pack-free/files/KayKit_Forest_Nature_Pack_1.0_FREE/Assets/gltf/Grass_2_D_Singlesided_Color1.gltf"
+   }
+  ]
+ },
+ {
+  "package": "BF_StyleA_Village",
+  "file": "BF_StyleA_Village.glb",
+  "bytes": 1587048,
+  "sha256": "180940e9f647ccceb23a67ef2c7bb00bafad94b3c46e083ff337577724a8e0d7",
+  "meshes": 36,
+  "triangles": 28645,
+  "texture": "hexagons_medieval.png",
+  "texture_px": [
+   1024,
+   1024
+  ],
+  "members": [
+   {
+    "short_id": "d6be04f2adef",
+    "node": "building_market_blue",
+    "group": "building",
+    "triangles": 3125,
+    "parts": 1,
+    "size_m": [
+     1.799,
+     0.982,
+     1.316
+    ],
+    "base_y_m": -0.006,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_market_blue.gltf"
+   },
+   {
+    "short_id": "7d965075dbd6",
+    "node": "building_blacksmith_blue",
+    "group": "building",
+    "triangles": 2410,
+    "parts": 1,
+    "size_m": [
+     1.288,
+     0.985,
+     1.245
+    ],
+    "base_y_m": -0.005,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_blacksmith_blue.gltf"
+   },
+   {
+    "short_id": "ae022406de00",
+    "node": "building_lumbermill_blue",
+    "group": "building",
+    "triangles": 3170,
+    "parts": 3,
+    "size_m": [
+     1.367,
+     1.054,
+     1.027
+    ],
+    "base_y_m": -0.004,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_lumbermill_blue.gltf"
+   },
+   {
+    "short_id": "275a50521f39",
+    "node": "building_tavern_blue",
+    "group": "building",
+    "triangles": 2992,
+    "parts": 1,
+    "size_m": [
+     1.172,
+     1.397,
+     1.332
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_tavern_blue.gltf"
+   },
+   {
+    "short_id": "babba4cf0762",
+    "node": "building_tower_A_blue",
+    "group": "building",
+    "triangles": 2138,
+    "parts": 2,
+    "size_m": [
+     0.93,
+     1.5,
+     1.111
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_tower_A_blue.gltf"
+   },
+   {
+    "short_id": "1ca54cf08de6",
+    "node": "building_tower_B_blue",
+    "group": "building",
+    "triangles": 2418,
+    "parts": 2,
+    "size_m": [
+     0.93,
+     1.5,
+     1.111
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_tower_B_blue.gltf"
+   },
+   {
+    "short_id": "c3ba4792d246",
+    "node": "building_home_A_blue",
+    "group": "building",
+    "triangles": 1011,
+    "parts": 1,
+    "size_m": [
+     0.792,
+     0.93,
+     0.854
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_home_A_blue.gltf"
+   },
+   {
+    "short_id": "901723909489",
+    "node": "building_home_B_blue",
+    "group": "building",
+    "triangles": 1393,
+    "parts": 1,
+    "size_m": [
+     0.875,
+     1.28,
+     1.099
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_home_B_blue.gltf"
+   },
+   {
+    "short_id": "9f1fb649d89e",
+    "node": "building_well_blue",
+    "group": "building",
+    "triangles": 726,
+    "parts": 1,
+    "size_m": [
+     0.652,
+     0.826,
+     0.751
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_well_blue.gltf"
+   },
+   {
+    "short_id": "9c5010ea9218",
+    "node": "building_windmill_blue",
+    "group": "building",
+    "triangles": 2653,
+    "parts": 3,
+    "size_m": [
+     1.126,
+     0.685,
+     0.794
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_windmill_blue.gltf"
+   },
+   {
+    "short_id": "fafd3a5c9a10",
+    "node": "building_watermill_blue",
+    "group": "building",
+    "triangles": 1921,
+    "parts": 2,
+    "size_m": [
+     0.989,
+     1.568,
+     1.236
+    ],
+    "base_y_m": -0.35,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/blue/building_watermill_blue.gltf"
+   },
+   {
+    "short_id": "737a3af41d59",
+    "node": "fence_wood_straight",
+    "group": "fence",
+    "triangles": 212,
+    "parts": 1,
+    "size_m": [
+     0.1,
+     0.55,
+     1.155
+    ],
+    "base_y_m": -0.05,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/neutral/fence_wood_straight.gltf"
+   },
+   {
+    "short_id": "3ec0a77e9a4b",
+    "node": "fence_wood_straight_gate",
+    "group": "fence",
+    "triangles": 308,
+    "parts": 2,
+    "size_m": [
+     0.14,
+     0.65,
+     1.155
+    ],
+    "base_y_m": -0.05,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/neutral/fence_wood_straight_gate.gltf"
+   },
+   {
+    "short_id": "77f22fce16c0",
+    "node": "fence_stone_straight",
+    "group": "fence",
+    "triangles": 284,
+    "parts": 1,
+    "size_m": [
+     0.2,
+     0.269,
+     1.155
+    ],
+    "base_y_m": -0.05,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/neutral/fence_stone_straight.gltf"
+   },
+   {
+    "short_id": "11a5010d3896",
+    "node": "fence_stone_straight_gate",
+    "group": "fence",
+    "triangles": 296,
+    "parts": 2,
+    "size_m": [
+     0.2,
+     0.269,
+     1.155
+    ],
+    "base_y_m": -0.05,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/buildings/neutral/fence_stone_straight_gate.gltf"
+   },
+   {
+    "short_id": "510c75dd0f39",
+    "node": "tree_single_A_cut",
+    "group": "stump",
+    "triangles": 16,
+    "parts": 1,
+    "size_m": [
+     0.17,
+     0.33,
+     0.162
+    ],
+    "base_y_m": -0.103,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/nature/tree_single_A_cut.gltf"
+   },
+   {
+    "short_id": "ff5cb04fb25e",
+    "node": "tree_single_B_cut",
+    "group": "stump",
+    "triangles": 38,
+    "parts": 1,
+    "size_m": [
+     0.181,
+     0.237,
+     0.19
+    ],
+    "base_y_m": -0.1,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/nature/tree_single_B_cut.gltf"
+   },
+   {
+    "short_id": "25b6f0830285",
+    "node": "trees_A_cut",
+    "group": "stump",
+    "triangles": 288,
+    "parts": 1,
+    "size_m": [
+     1.664,
+     0.21,
+     1.685
+    ],
+    "base_y_m": -0.013,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/nature/trees_A_cut.gltf"
+   },
+   {
+    "short_id": "9cf756f9fc27",
+    "node": "trees_B_cut",
+    "group": "stump",
+    "triangles": 266,
+    "parts": 1,
+    "size_m": [
+     1.402,
+     0.173,
+     1.461
+    ],
+    "base_y_m": -0.022,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/nature/trees_B_cut.gltf"
+   },
+   {
+    "short_id": "9c89a1591700",
+    "node": "barrel",
+    "group": "prop",
+    "triangles": 240,
+    "parts": 1,
+    "size_m": [
+     0.201,
+     0.212,
+     0.201
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/barrel.gltf"
+   },
+   {
+    "short_id": "836b0e3cda1f",
+    "node": "bucket_empty",
+    "group": "prop",
+    "triangles": 128,
+    "parts": 1,
+    "size_m": [
+     0.14,
+     0.125,
+     0.14
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/bucket_empty.gltf"
+   },
+   {
+    "short_id": "39791011fed1",
+    "node": "bucket_water",
+    "group": "prop",
+    "triangles": 128,
+    "parts": 1,
+    "size_m": [
+     0.14,
+     0.105,
+     0.14
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/bucket_water.gltf"
+   },
+   {
+    "short_id": "5cd4fb4ff5dd",
+    "node": "crate_A_big",
+    "group": "prop",
+    "triangles": 132,
+    "parts": 1,
+    "size_m": [
+     0.21,
+     0.21,
+     0.21
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_A_big.gltf"
+   },
+   {
+    "short_id": "7da5bd2cbb55",
+    "node": "crate_A_small",
+    "group": "prop",
+    "triangles": 132,
+    "parts": 1,
+    "size_m": [
+     0.14,
+     0.14,
+     0.14
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_A_small.gltf"
+   },
+   {
+    "short_id": "6583b1455e94",
+    "node": "crate_B_big",
+    "group": "prop",
+    "triangles": 132,
+    "parts": 1,
+    "size_m": [
+     0.21,
+     0.21,
+     0.21
+    ],
+    "base_y_m": 0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_B_big.gltf"
+   },
+   {
+    "short_id": "eaf243aefbe0",
+    "node": "crate_long_A",
+    "group": "prop",
+    "triangles": 522,
+    "parts": 1,
+    "size_m": [
+     0.4,
+     0.15,
+     0.2
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_long_A.gltf"
+   },
+   {
+    "short_id": "f17238cdaf1f",
+    "node": "crate_long_C",
+    "group": "prop",
+    "triangles": 266,
+    "parts": 1,
+    "size_m": [
+     0.4,
+     0.199,
+     0.2
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_long_C.gltf"
+   },
+   {
+    "short_id": "f28727cbff29",
+    "node": "crate_open",
+    "group": "prop",
+    "triangles": 260,
+    "parts": 1,
+    "size_m": [
+     0.332,
+     0.206,
+     0.2
+    ],
+    "base_y_m": -0.006,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/crate_open.gltf"
+   },
+   {
+    "short_id": "d364dfeaf2ce",
+    "node": "flag_blue",
+    "group": "prop",
+    "triangles": 48,
+    "parts": 1,
+    "size_m": [
+     0.055,
+     0.277,
+     0.264
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/flag_blue.gltf"
+   },
+   {
+    "short_id": "ed997af181ed",
+    "node": "ladder",
+    "group": "prop",
+    "triangles": 84,
+    "parts": 1,
+    "size_m": [
+     0.253,
+     0.77,
+     0.051
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/ladder.gltf"
+   },
+   {
+    "short_id": "2e9da9fab30c",
+    "node": "pallet",
+    "group": "prop",
+    "triangles": 72,
+    "parts": 1,
+    "size_m": [
+     0.3,
+     0.08,
+     0.3
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/pallet.gltf"
+   },
+   {
+    "short_id": "ccbad5817510",
+    "node": "sack",
+    "group": "prop",
+    "triangles": 92,
+    "parts": 1,
+    "size_m": [
+     0.107,
+     0.065,
+     0.16
+    ],
+    "base_y_m": -0.002,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/sack.gltf"
+   },
+   {
+    "short_id": "25e3bd866873",
+    "node": "tent",
+    "group": "prop",
+    "triangles": 86,
+    "parts": 1,
+    "size_m": [
+     0.516,
+     0.516,
+     0.516
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/tent.gltf"
+   },
+   {
+    "short_id": "2fd88c5beac0",
+    "node": "weaponrack",
+    "group": "prop",
+    "triangles": 42,
+    "parts": 1,
+    "size_m": [
+     0.2,
+     0.24,
+     0.13
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/weaponrack.gltf"
+   },
+   {
+    "short_id": "cdf778581e89",
+    "node": "wheelbarrow",
+    "group": "prop",
+    "triangles": 396,
+    "parts": 1,
+    "size_m": [
+     0.238,
+     0.188,
+     0.506
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/wheelbarrow.gltf"
+   },
+   {
+    "short_id": "d72ac01f2d9b",
+    "node": "resource_lumber",
+    "group": "prop",
+    "triangles": 220,
+    "parts": 1,
+    "size_m": [
+     0.686,
+     0.21,
+     0.33
+    ],
+    "base_y_m": -0.0,
+    "source": "KayKit-Medieval-Hexagon-Pack-free/files/KayKit_Medieval_Hexagon_Pack_1.0_FREE/Assets/gltf/decoration/props/resource_lumber.gltf"
+   }
+  ]
+ },
+ {
+  "package": "BF_StyleA_Resources",
+  "file": "BF_StyleA_Resources.glb",
+  "bytes": 478944,
+  "sha256": "1c906ad9786e1b39d1a3cacf99d15113df1054018d465ce1507e8af4578ee56e",
+  "meshes": 10,
+  "triangles": 7556,
+  "texture": "resource_bits_texture.png",
+  "texture_px": [
+   1024,
+   1024
+  ],
+  "members": [
+   {
+    "short_id": "a07d85518deb",
+    "node": "Wood_Log_A",
+    "group": "wood",
+    "triangles": 756,
+    "parts": 1,
+    "size_m": [
+     0.721,
+     0.733,
+     1.35
+    ],
+    "base_y_m": -0.276,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_A.gltf"
+   },
+   {
+    "short_id": "8e4fb1916d1f",
+    "node": "Wood_Log_B",
+    "group": "wood",
+    "triangles": 580,
+    "parts": 1,
+    "size_m": [
+     0.549,
+     0.551,
+     1.35
+    ],
+    "base_y_m": -0.276,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_B.gltf"
+   },
+   {
+    "short_id": "ce24860bc28c",
+    "node": "Wood_Log_Stack",
+    "group": "wood",
+    "triangles": 3576,
+    "parts": 1,
+    "size_m": [
+     1.677,
+     1.498,
+     1.5
+    ],
+    "base_y_m": -0.006,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Log_Stack.gltf"
+   },
+   {
+    "short_id": "b3a52b6bda12",
+    "node": "Wood_Plank_A",
+    "group": "wood",
+    "triangles": 28,
+    "parts": 1,
+    "size_m": [
+     0.4,
+     0.15,
+     1.5
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_A.gltf"
+   },
+   {
+    "short_id": "dab15d077ab2",
+    "node": "Wood_Plank_B",
+    "group": "wood",
+    "triangles": 52,
+    "parts": 1,
+    "size_m": [
+     0.4,
+     0.15,
+     1.5
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_B.gltf"
+   },
+   {
+    "short_id": "2565507f7444",
+    "node": "Wood_Plank_C",
+    "group": "wood",
+    "triangles": 76,
+    "parts": 1,
+    "size_m": [
+     0.4,
+     0.15,
+     1.5
+    ],
+    "base_y_m": 0,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Plank_C.gltf"
+   },
+   {
+    "short_id": "281c84a9a3b1",
+    "node": "Wood_Planks_Stack_Large",
+    "group": "wood",
+    "triangles": 1176,
+    "parts": 1,
+    "size_m": [
+     1.666,
+     1.223,
+     1.615
+    ],
+    "base_y_m": -0.007,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Large.gltf"
+   },
+   {
+    "short_id": "a53743328785",
+    "node": "Wood_Planks_Stack_Medium",
+    "group": "wood",
+    "triangles": 704,
+    "parts": 1,
+    "size_m": [
+     1.666,
+     0.623,
+     1.615
+    ],
+    "base_y_m": -0.007,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Medium.gltf"
+   },
+   {
+    "short_id": "568c96d26e85",
+    "node": "Wood_Planks_Stack_Small",
+    "group": "wood",
+    "triangles": 248,
+    "parts": 1,
+    "size_m": [
+     0.846,
+     0.323,
+     1.6
+    ],
+    "base_y_m": -0.007,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Wood_Planks_Stack_Small.gltf"
+   },
+   {
+    "short_id": "883724c44118",
+    "node": "Gold_Nuggets",
+    "group": "reward",
+    "triangles": 360,
+    "parts": 1,
+    "size_m": [
+     0.929,
+     0.475,
+     0.85
+    ],
+    "base_y_m": -0.032,
+    "source": "KayKit-Resource-Bits-free/files/KayKit_ResourceBits_1.0_FREE/Assets/gltf/Gold_Nuggets.gltf"
+   }
+  ]
+ }
+]

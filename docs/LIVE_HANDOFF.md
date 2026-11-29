@@ -1,6 +1,7 @@
 # Blade Forest — Live AI Handoff
 
 > **START HERE WHEN SWITCHING BETWEEN CLAUDE AND CODEX.**
+> **2026-11-29 · Claude M1-A preparation (MSI laptop).** KayKit packs downloaded and hash-verified, three GLBs built. **0 of 3 uploaded** (Studio upload-folder permission pending). No Studio edits; private dev still **v115**; editor released. See [M1-A import log](makeover/M1_A_ASSET_IMPORT.md).
 > **Claude — issue #1 premium makeover, M0 + first M1 slice (2026-11-23 00:30 PST).** Private **v113** saved; rollback checkpoint **v107**. Everything new is behind `Workspace.BladeHavenMakeover = "m1"`. Editor **released** in Edit mode. Upload batch **M1-A awaits owner approval**. See [M0/M1 results](makeover/M0_M1_RESULTS.md).
 > **Codex Teleport Validation and Island Horizons.** Private **v105** is cloud-saved. The editor is released in Edit mode. All eight single-client routes and the isolated rejoin passed. Two-client arrival and streaming disconnect remain unverified. See the [world handoff](world/WORLD_EDGE_RESULTS.md).
 > **Codex Professional Asset Rebuild.** The imported Kenney rebuild is active in private **v98**. Studio is in Edit mode and the editor is released. See the [rebuild results and Play captures](art/ART_REBUILD_RESULTS.md).
@@ -23,12 +24,12 @@
 | Project | Blade Forest |
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
-| Most recent documented place version | Private **v115** (no script changes since v113: all 113 live scripts match `art/claude-premium-makeover` @ 45ecfd7; v114–v115 are saves from opening the place on the new MSI laptop, cloud update `2026-11-29T21:13:10Z`). M1 rollback checkpoint v107. |
-| Active AI editor | **Claude** (M1-A KayKit upload and Timber Haven integration, claimed 2026-11-29 13:45 PST, MSI laptop, branch `art/claude-premium-makeover`) |
-| Last handoff author / time | Claude, issue #1 M0/M1 slice, 2026-11-23 00:30 PST. |
+| Most recent documented place version | Private **v115**, unchanged this session (cloud `updateTime` 2026-11-29T21:13:10Z). No script changes since v113: all 113 live scripts match `art/claude-premium-makeover`. v114–v115 are saves from opening the place on the MSI laptop. M1 rollback checkpoint v107. |
+| Active AI editor | None. Claude released 2026-11-29 ~13:55 PST after the M1-A preparation session. Studio in Edit mode, no Studio edits made. |
+| Last handoff author / time | Claude, M1-A preparation, 2026-11-29 ~13:55 PST (MSI laptop). |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | **M1-A in progress** (owner approved 2026-11-29: upload BF_StyleA_Forest/Village/Resources, integrate into Timber Haven, private dev only). Starting point v115. |
-| Next action | Owner: approve or decline upload batch M1-A on issue #1. Then Claude finishes M1 (KayKit trees and stations) per [M0/M1 results §10](makeover/M0_M1_RESULTS.md). |
+| Current task | None claimed. **M1-A partly done:** the three KayKit packs are downloaded and hash-verified, and the three GLB packages are built and validated (`docs/makeover/M1_A_ASSET_IMPORT.md`). **0 of 3 uploaded**: blocked by the Studio upload-directory permission. No integration yet (`docs/makeover/M1_A_INTEGRATION_RESULTS.md`). |
+| Next action | Owner: in Roblox Studio, **Assistant → Settings → MCP Permissions**, add `C:\Users\mario\Documents\HEX-Forge-Asset-Library\working\M1-A` to the approved upload directories. Then Claude uploads BF_StyleA_Forest / Village / Resources, records the asset IDs, and does the quarantine, comparison scene and Timber Haven integration per the integration plan. |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
 | Working scripts in GitHub? | **Yes, on branches, not `main`.** `p0/script-export` (34-script baseline) → `p1a/island-prototype` → `p1a/m1-arrival-slot-fix` → `p1b2/crystal-wilds` @ `0fc997d` (35 scripts; BladeConfig + WorldServer changed) → `p1b2r/dense-forest` @ `a893300` (no script changes) → `p1b2r/camera-visibility-fix` (ChopEffects changed). Design branches: `proposal/p1b2-dense-forest` @ `63937f9`, `proposal/p1b2r-camera-visibility` @ `49e6e81` |
