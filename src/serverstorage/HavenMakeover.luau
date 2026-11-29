@@ -271,7 +271,8 @@ function M.Apply(active)
 	local root=Instance.new("Folder") root.Name="HavenMakeover" root.Parent=active
 	ground(timber,stats)
 	paths(timber,scenery,stats)
-	keeper(root,V(-40,TOP,-3044),V(0,0,-1),stats)
+	-- M1-B: HavenStyleA places every station keeper (including Ranger Wren) once stations are oriented.
+	if workspace:GetAttribute("BladeHavenPolish")~="m1b" then keeper(root,V(-40,TOP,-3044),V(0,0,-1),stats) end
 	for _,prompt in ipairs(timber:GetDescendants()) do
 		-- Only station counters (OpenPanel); travel prompts keep their own portal controller.
 		if prompt:IsA("ProximityPrompt") and prompt:GetAttribute("OpenPanel")~=nil and prompt:GetAttribute("TravelTo")==nil then

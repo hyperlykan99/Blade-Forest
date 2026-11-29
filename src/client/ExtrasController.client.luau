@@ -315,7 +315,8 @@ ProximityPromptService.PromptTriggered:Connect(function(prompt)
 		eggIndex=table.find(Character.Islands,player:GetAttribute("CurrentIsland")) or 1
 		pPanel.Visible=true
 		refreshPets()
-	elseif which == "Sawmill" then mPanel.Visible = true refreshMarket() end
+	-- The Timber Haven Log Market counter is tagged "Market" (M4Architecture); older builds used "Sawmill".
+	elseif which == "Sawmill" or which == "Market" then mPanel.Visible = true refreshMarket() end
 end)
 
 --------------------------------------------------------------------

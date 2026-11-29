@@ -46,7 +46,7 @@ placeStatusRail()
 local bossFrame = statusRail:WaitForChild("BossFrame")
 local zoneLabel = gui.ZoneLabel
 
-local GREEN = Color3.fromRGB(60, 200, 90)
+local GREEN = workspace:GetAttribute("BladeHavenPolish") == "m1b" and Color3.fromRGB(70, 172, 96) or Color3.fromRGB(60, 200, 90) -- M1-B: Haven Guild emerald
 local GREY = Color3.fromRGB(100, 100, 115)
 local GOLD = Color3.fromRGB(255, 170, 40)
 local BLUE = Color3.fromRGB(70, 130, 255)

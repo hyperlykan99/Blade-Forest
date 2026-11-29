@@ -1,6 +1,7 @@
 # Blade Forest — Live AI Handoff
 
 > **START HERE WHEN SWITCHING BETWEEN CLAUDE AND CODEX.**
+> **2026-11-29 · Claude M1-B (MSI laptop).** Timber Haven polish behind `BladeHavenPolish = "m1b"`: station orientation, Style A rim/lodge/gateways, two-sided signs, 8 station keepers, panel fit + scrolling, emerald buttons, multicolour Rainbow, rarity motes. Also fixed two bugs: 13/14 Style A tree crowns were drawn away from their hitboxes (M1-A), and the Log Market counter opened nothing. Private **v132** saved; rollback **v121**; editor released. See [M1-B results](makeover/M1_B_POLISH_RESULTS.md).
 > **2026-11-29 · Claude M1-A (MSI laptop).** 3/3 KayKit packages uploaded and integrated into Timber Haven (trees, 14 buildings, props) behind `BladeStyleA`. Private dev saved **v121**; checkpoint v115; editor released. See [M1-A results](makeover/M1_A_INTEGRATION_RESULTS.md). Commit `c3a3464`.
 > **Claude — issue #1 premium makeover, M0 + first M1 slice (2026-11-23 00:30 PST).** Private **v113** saved; rollback checkpoint **v107**. Everything new is behind `Workspace.BladeHavenMakeover = "m1"`. Editor **released** in Edit mode. Upload batch **M1-A awaits owner approval**. See [M0/M1 results](makeover/M0_M1_RESULTS.md).
 > **Codex Teleport Validation and Island Horizons.** Private **v105** is cloud-saved. The editor is released in Edit mode. All eight single-client routes and the isolated rejoin passed. Two-client arrival and streaming disconnect remain unverified. See the [world handoff](world/WORLD_EDGE_RESULTS.md).
@@ -24,12 +25,12 @@
 | Project | Blade Forest |
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
-| Most recent documented place version | Private **v121** (M1-A integration; cloud `updateTime` 2026-11-29T22:15:18Z). M1-A rollback checkpoint **v115**. v116–v120 are Team Create saves during play-tests. Earlier: v113 M1 slice, v107 M1 checkpoint. |
-| Active AI editor | **Claude** (M1-B Timber Haven polish, claimed 2026-11-29 14:25 PST, MSI laptop, branch `art/claude-premium-makeover`) |
-| Last handoff author / time | Claude, M1-A upload and Timber Haven integration, 2026-11-29 ~14:20 PST (MSI laptop). |
+| Most recent documented place version | Private **v132** (M1-B polish, 2026-11-29). Rollback checkpoint **v121** (M1-A). v122–v131 are Team Create saves during play-tests. |
+| Active AI editor | **None** (Claude released the editor after M1-B, 2026-11-29 ~15:20 PST) |
+| Last handoff author / time | Claude, M1-B Timber Haven polish, 2026-11-29 ~15:20 PST (MSI laptop). |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | **M1-B in progress** (owner-authorized polish: orientation, legacy visuals, edges, UI, NPC keepers, tree/mutation polish, performance). Rollback checkpoint **v121**. |
-| Next action | Owner: review the M1-A captures, then test Timber Haven on a real phone (Style A crowns are ~3× the v98 triangle budget). Then Claude continues M1 Phase 8 (edges, Portal Cliffs, signs, keepers, Upgrades-panel overlap and lime buttons, billboard cleanup). |
+| Current task | **None claimed.** M1-B complete; stopped after M1-B as instructed. |
+| Next action | Owner: review `docs/makeover/M1_B_POLISH_RESULTS.md` and the `M1B_*` captures, then play Timber Haven on a physical phone (FPS + touch). Decide §9 items (paid KayKit colour variants, compact phone Upgrades cards). |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
 | Working scripts in GitHub? | **Yes, on branches, not `main`.** `p0/script-export` (34-script baseline) → `p1a/island-prototype` → `p1a/m1-arrival-slot-fix` → `p1b2/crystal-wilds` @ `0fc997d` (35 scripts; BladeConfig + WorldServer changed) → `p1b2r/dense-forest` @ `a893300` (no script changes) → `p1b2r/camera-visibility-fix` (ChopEffects changed). Design branches: `proposal/p1b2-dense-forest` @ `63937f9`, `proposal/p1b2r-camera-visibility` @ `49e6e81` |
@@ -92,14 +93,14 @@
 
 | Item | Entry |
 | --- | --- |
-| AI | None, editor released |
-| Task | Teleport validation and island horizons |
-| Private place | `103379930563763` / `10777797608`. **v105**, Edit mode, cloud update `2026-11-23T00:40:15.182Z`. Both QA flags cleared and temporary Studio test scripts removed. |
-| Git branch | `world/teleports-and-infinite-horizons` |
-| Rollback | Private cloud **v99** checkpoint and original source copies in `ServerStorage.WorldHorizonRollback`. Clear `Workspace.BladeForestHorizons` and restart for a scenery-only rollback. |
-| Validation | Eight real prompts, exact-threshold prepared tests, safe returns, isolated rejoin and 620 Crystal coordinates verified. |
-| Open checks | Two-client arrival separation, a disconnect during streaming, physical devices and Studio frame-time regression. |
-| Evidence | [World results](world/WORLD_EDGE_RESULTS.md) · [Teleport matrix](world/TELEPORT_VALIDATION.md) · [Visual design and asset sources](world/INFINITE_HORIZON_DESIGN.md) |
+| AI | None, editor released (Claude, M1-B, 2026-11-29 ~15:20 PST) |
+| Task | M1-B Timber Haven professional polish (complete) |
+| Private place | `103379930563763` / `10777797608`. **v132**, Edit mode. `BladeForestQAProfile` cleared. Switches: `BladeHavenMakeover=m1`, `BladeStyleA=m1a`, `BladeHavenPolish=m1b`. |
+| Git branch | `art/claude-premium-makeover` |
+| Rollback | Private **v121**, or clear `BladeHavenPolish` and restart, or `ServerStorage.PolishRollback` (`*_PreM1B` scripts, `StyleATrees_PreM1B`, `StyleA_Pine_Rare_PreM1B`). |
+| Validation | Play on one client with the QA profile: arrival, 7 station prompts, chopping/falling/regrowth, 4 mutations, leaderboards, Timber↔Frostbound and Timber↔Crystal both ways, quests, iPhone XR emulator layout, foreground Studio benchmarks. |
+| Open checks | Physical phone FPS/touch, locked-portal toast with a low-progress profile, multi-client. |
+| Evidence | [M1-B results](makeover/M1_B_POLISH_RESULTS.md) · `docs/makeover/M1B_*.jpg` |
 
 ## Codex → next editor (Project Wow Factor)
 

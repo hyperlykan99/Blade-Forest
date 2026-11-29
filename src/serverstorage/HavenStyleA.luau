@@ -4,6 +4,8 @@
 -- station foundations, counters, prompts and travel are not changed.
 -- Assets: ServerStorage.StyleAAssets (built in Edit from uploads 73726476288726 / 119167768377579 /
 -- 113951786971731, see docs/makeover/M1_A_ASSET_IMPORT.md).
+-- M1-B polish (Workspace.BladeHavenPolish = "m1b"): station orientation, legacy scenery, horizon grade,
+-- rim rocks, station keepers. Clear BladeHavenPolish to return to the M1-A look.
 local ServerStorage=game:GetService("ServerStorage")
 local M={}
 local V,CF=Vector3.new,CFrame.new
@@ -22,11 +24,33 @@ function M.Trees(professional)
 	for _,tpl in ipairs(trees:GetChildren()) do
 		local id=tpl:GetAttribute("TreeTypeFor")
 		if id and (id:sub(1,6)=="Grove_" or id:sub(1,5)=="Pine_") and professional.Templates[id] then
-			professional.Templates[id]=tpl:Clone()
+			local t=tpl:Clone()
+			if workspace:GetAttribute("BladeHavenPolish")=="m1b" then M.Aura(t,id:match("_(%a+)$")) end
+			professional.Templates[id]=t
 			n+=1
 		end
 	end
 	return n
+end
+
+-- M1-B rarity accents. The crown is one textured mesh, so a tint can only shift its greens; Epic and
+-- above also carry slow motes in the rarity colour so a high-tier tree reads at a glance. Low rates keep
+-- the whole forest (110 such trees) to a few hundred live particles. Mutation looks keep the motes.
+local AURA={
+	Epic={Color3.fromRGB(196,120,255),1.2}, Legendary={Color3.fromRGB(255,206,72),1.8},
+	Mythic={Color3.fromRGB(255,96,80),2.2}, Secret={Color3.fromRGB(150,110,255),2},
+}
+function M.Aura(template,rarity)
+	local a=AURA[rarity or ""]
+	local crown=template:FindFirstChildWhichIsA("MeshPart",true)
+	if not (a and crown) then return end
+	local e=Instance.new("ParticleEmitter")
+	e.Name="RarityMotes" e.Color=ColorSequence.new(a[1]) e.LightEmission=.7 e.Rate=a[2]
+	e.Lifetime=NumberRange.new(2,3) e.Speed=NumberRange.new(.3,.9) e.SpreadAngle=Vector2.new(180,180)
+	e.Size=NumberSequence.new({NumberSequenceKeypoint.new(0,.55),NumberSequenceKeypoint.new(1,0)})
+	e.Transparency=NumberSequence.new({NumberSequenceKeypoint.new(0,.2),NumberSequenceKeypoint.new(1,1)})
+	e.Shape=Enum.ParticleEmitterShape.Box e.ShapeStyle=Enum.ParticleEmitterShapeStyle.Volume
+	e.Parent=crown
 end
 
 -- Place a bank model so its bounding-box bottom-centre sits at `at` (CFrame, front = -Z), scaled uniformly.
@@ -151,9 +175,329 @@ local VIGNETTES={
 	{V(-300,0,-2920),.2,{{"Resources","Wood_Log_Stack",3,V(0,0,0)},{"Props","trees_B_cut",7,V(-7,0,2)},{"Props","wheelbarrow",9,V(5,0,-3)}}},
 }
 
+
+local function polishOn() return workspace:GetAttribute("BladeHavenPolish")=="m1b" end
+local R=Color3.fromRGB
+
+-- M1-B 1. Orientation: these stations open toward the trail players actually arrive on. The whole
+-- station model (foundation, invisible walls, counter, prompt, labels) turns 180° about its foundation,
+-- so prompts, cards and service bindings are the same instances. Runs before HavenMakeover/Dress.
+local FACE_NORTH={["Trail Guide"]=true,["Village Records"]=true,["Log Market"]=true,["Upgrade Hall"]=true,
+	["Forge Workshop"]=true,["Weapon Gallery"]=true,["Pet Sanctuary"]=true}
+function M.Orient(active)
+	if not polishOn() then return 0 end
+	local timber=active.TimberHaven.TimberHaven
+	local n=0
+	for _,m in ipairs(timber:GetDescendants()) do
+		if m:IsA("Model") and FACE_NORTH[m.Name] then
+			local f=m:FindFirstChild("Foundation")
+			if f and f.CFrame.LookVector.Z<0 then
+				local turn=f.CFrame*CFrame.Angles(0,math.pi,0)*f.CFrame:Inverse()
+				m:PivotTo(turn*m:GetPivot())
+				m:SetAttribute("StyleAOriented",true)
+				n+=1
+			end
+		end
+	end
+	-- The Crafters' Plaza signboard moves to the plaza side the stations now face.
+	local sign=timber:FindFirstChild("Crafters' Plaza sign",true)
+	if sign then
+		local p=sign:GetPivot()
+		sign:PivotTo(CFrame.new(-24,p.Position.Y,-3086)*CFrame.Angles(0,math.pi,0)*(p-p.Position))
+	end
+	return n
+end
+
+-- M1-B 2. Legacy Kenney scenery: Records Hall becomes a Style A lodge row; the remaining Kenney
+-- landmarks take flat colours from the Style A palette (their texture atlas is cleared).
+local RECOLOR={
+	GateArch={R(176,160,140),Enum.Material.Slate}, Cliff={R(150,148,150),Enum.Material.Slate},
+	Bridge={R(150,98,60),Enum.Material.Wood}, River={R(86,166,190),Enum.Material.SmoothPlastic},
+	Waterfall={R(128,194,226),Enum.Material.SmoothPlastic}, RuinedWall={R(160,150,138),Enum.Material.Slate},
+}
+-- Portal Cliffs gateways: low KayKit stone walls flank each threshold so the plain piers read as part of a
+-- built gateway. Visual only; the Threshold, piers, inlays and the Interaction part are not touched.
+local function gateways(root,b,timber,stats)
+	local cliffs=timber:FindFirstChild("Portal Cliffs")
+	local wall=b.Props:FindFirstChild("fence_stone_straight")
+	if not (cliffs and wall) then return end
+	local raw=sizeOf(wall)
+	for _,g in ipairs(cliffs:GetChildren()) do
+		local th=g:IsA("Model") and g:FindFirstChild("Threshold")
+		if th then
+			local base=th.CFrame*CF(0,th.Size.Y/2,0)
+			for _,side in ipairs({-1,1}) do
+				put(root,wall,base*CF(side*(th.Size.X/2+raw.X*(3.2/raw.Y)/2+.4),0,0),3.2/raw.Y,false,"Gateway wall")
+			end
+			stats.Gateways+=1
+		end
+	end
+end
+-- Dark slate primitives (arena standing stones, portal piers) take the weathered stone of the rim rocks.
+local STONE_PARTS={["Standing stone"]=true,["Portal pier"]=true}
+local function stones(timber,stats)
+	for _,p in ipairs(timber:GetDescendants()) do
+		if p:IsA("BasePart") and STONE_PARTS[p.Name] and p.Transparency<1 then
+			p.Color=R(160,154,142) p.Material=Enum.Material.Slate
+			stats.Recolored+=1
+		end
+	end
+end
+local function legacy(root,b,active,stats)
+	local sceneryRoot=active:FindFirstChild("ProfessionalForestScenery")
+	local scenery=sceneryRoot and sceneryRoot:FindFirstChild("Timber Haven")
+	if not scenery then return end
+	for _,p in ipairs(scenery:GetChildren()) do
+		local rc=p:IsA("MeshPart") and p.Transparency<1 and RECOLOR[p.Name]
+		if rc then
+			p.TextureID="" p.Color=rc[1] p.Material=rc[2]
+			stats.Recolored+=1
+		elseif p.Name=="RecordsHall" and p:IsA("BasePart") and p.Transparency<1 then
+			-- Face the leaderboards (the hall is their backdrop).
+			local boards=workspace:FindFirstChild("Map") and workspace.Map:FindFirstChild("Leaderboards")
+			local look=-p.CFrame.LookVector
+			if boards then
+				local sum,c=Vector3.zero,0
+				for _,bd in ipairs(boards:GetChildren()) do if bd:IsA("Model") then sum+=bd:GetPivot().Position c+=1 end end
+				if c>0 then local d=(sum/c-p.Position)*Vector3.new(1,0,1) if d.Magnitude>1 then look=d.Unit end end
+			end
+			-- Stand the row well behind the boards and tall enough that the roofs rise above them.
+			local base=p.CFrame*CF(0,-p.Size.Y/2,0)-look*14
+			-- KayKit fronts face -Z, so build a frame whose -Z points at the boards.
+			local frame=CFrame.lookAt(base.Position,base.Position+look)
+			local right=frame.RightVector
+			local row={{"building_tavern_blue",0,25},{"building_home_B_blue",-29,19},{"building_home_A_blue",29,18}}
+			for _,r in ipairs(row) do
+				local src=b.Buildings:FindFirstChild(r[1])
+				if src then
+					local raw=sizeOf(src)
+					put(root,src,frame+right*r[2],r[3]/raw.Y,true,"Records Lodge · "..r[1])
+				end
+			end
+			local fence=b.Props:FindFirstChild("fence_wood_straight")
+			for _,x in ipairs({-42,-16,16,42}) do
+				if fence then put(root,fence,(frame+right*x+frame.LookVector*5)*CFrame.Angles(0,math.pi/2,0),6,false) end
+			end
+			p.Transparency=1
+			stats.Recolored+=1
+		end
+	end
+end
+
+-- M1-B 3. Horizon grade: the Woodland Valley meshes keep their shapes; colours shift toward the Style A
+-- greens and fade into the haze with distance, so forest, hillside and ridges read as one landscape.
+local HORIZON={["Near escarpment"]=R(98,138,76),["Lower watershed slope"]=R(108,146,88),
+	["Pine silhouette"]=R(74,116,72),["Distant ridge"]=R(146,170,164)}
+local HAZE=R(186,204,206)
+local function horizon(active,stats)
+	local h=active:FindFirstChild("WorldHorizons")
+	local valley=h and h:FindFirstChild("Woodland Valley")
+	if not valley then return end
+	for _,p in ipairs(valley:GetDescendants()) do
+		local base=p:IsA("BasePart") and HORIZON[p.Name]
+		if base then
+			local d=(p.Position-V(0,0,-3000))*V(1,0,1)
+			local fade=math.clamp((d.Magnitude-420)/700,0,.55)
+			p.Color=base:Lerp(HAZE,fade)
+			p.Material=Enum.Material.SmoothPlastic
+			p.CastShadow=false
+			stats.Horizon+=1
+		end
+	end
+end
+
+-- M1-B 4. Rim: the plateau edge was lined with "Stratified cliff" blocks (plain dark Parts, no collision,
+-- no query). Each block is retired and a Style A rock of the same height stands in its place, sometimes with
+-- a low companion, so the edge reads as weathered stone instead of a row of boxes. Visual only.
+local RIM_ROCKS={"Rock_1_J","Rock_1_K","Rock_1_M","Rock_1_N","Rock_1_P","Rock_2_E","Rock_2_G","Rock_3_M","Rock_3_Q"}
+local function rim(root,b,timber,stats)
+	local rng=Random.new(4242)
+	local folder=Instance.new("Folder") folder.Name="Rim rocks" folder.Parent=root
+	-- Weathered stone tones (flat colour + Slate; the atlas made these read as dark blocks at distance).
+	local STONE={R(168,162,150),R(152,150,144),R(178,170,156),R(140,140,136)}
+	local function rock(at,h)
+		local src=b.Nature:FindFirstChild(RIM_ROCKS[rng:NextInteger(1,#RIM_ROCKS)])
+		if not src then return end
+		local raw=sizeOf(src)
+		local m=put(folder,src,at,h/raw.Y,false)
+		local tone=STONE[rng:NextInteger(1,#STONE)]
+		for _,q in ipairs(m:GetDescendants()) do
+			if q:IsA("MeshPart") then q.TextureID="" q.Color=tone q.Material=Enum.Material.Slate end
+			if q:IsA("BasePart") then q.CastShadow=false end
+		end
+		stats.RimRocks+=1
+	end
+	for _,p in ipairs(timber:GetChildren()) do
+		if p:IsA("BasePart") and p.Name=="Stratified cliff" and p.Transparency<1 and not p.CanCollide then
+			local base=p.Position-V(0,p.Size.Y/2,0)
+			local yaw=rng:NextNumber(0,6.28)
+			rock(CF(base)*CFrame.Angles(0,yaw,0),p.Size.Y*rng:NextNumber(.85,1.05))
+			if rng:NextNumber()<.5 then
+				local side=CFrame.Angles(0,yaw,0)*V(math.max(p.Size.X,p.Size.Z)*.6,0,rng:NextNumber(-3,3))
+				rock(CF(base+side)*CFrame.Angles(0,rng:NextNumber(0,6.28),0),p.Size.Y*rng:NextNumber(.3,.45))
+			end
+			p.Transparency=1
+			stats.CliffsRetired+=1
+		end
+	end
+end
+
+-- M1-B 5. Station keepers (Ranger Wren pattern): script-free R15 rig, role outfit, nameplate, idle,
+-- turn-to-face and wave. No collision, query or touch; anchored root, so no physics.
+local KEEPERS={
+	["Trail Guide"]={"Ranger Wren","Trail Guide",R(58,98,66),R(188,164,120),true},
+	["Log Market"]={"Merchant Bram","Log Market",R(176,124,52),R(96,64,40)},
+	["Upgrade Hall"]={"Sawyer Elm","Upgrade Hall",R(70,120,72),R(120,82,50)},
+	["Forge Workshop"]={"Smith Ironbark","Forge Workshop",R(70,66,70),R(150,60,44)},
+	["Weapon Gallery"]={"Curator Ash","Weapon Gallery",R(60,96,160),R(52,52,70)},
+	["Pet Sanctuary"]={"Keeper Fern","Pet Sanctuary",R(48,150,150),R(200,176,128)},
+	["Trait Shrine"]={"Mystic Sage","Trait Shrine",R(118,80,170),R(70,52,96)},
+	["Timber Altar"]={"Oracle Willow","Timber Altar",R(232,214,170),R(176,140,60)},
+}
+local ANIM={Idle="rbxassetid://507766388",Wave="rbxassetid://507770239"}
+local function plate(head,title,role)
+	local bb=Instance.new("BillboardGui")
+	bb.Name="HavenNameplate" bb.Size=UDim2.fromOffset(170,46) bb.StudsOffsetWorldSpace=V(0,2.35,0)
+	bb.MaxDistance=40 bb.LightInfluence=0 bb.Adornee=head bb.Parent=head
+	local t=Instance.new("TextLabel")
+	t.BackgroundTransparency=1 t.Size=UDim2.new(1,0,.58,0) t.Text=title
+	t.FontFace=Font.fromEnum(Enum.Font.FredokaOne) t.TextScaled=true t.TextColor3=R(255,232,168) t.Parent=bb
+	local s=Instance.new("UIStroke") s.Color=R(36,24,16) s.Thickness=2 s.Parent=t
+	local r=Instance.new("TextLabel")
+	r.BackgroundTransparency=1 r.Position=UDim2.fromScale(0,.58) r.Size=UDim2.new(1,0,.42,0) r.Text=role
+	r.FontFace=Font.fromEnum(Enum.Font.GothamBold) r.TextScaled=true r.TextColor3=R(214,236,196) r.Parent=bb
+	local s2=Instance.new("UIStroke") s2.Color=R(26,40,28) s2.Thickness=1.5 s2.Parent=r
+end
+local function keepers(root,timber,stats)
+	local src=ServerStorage:FindFirstChild("NPCModels") and ServerStorage.NPCModels:FindFirstChild("RogueLumberjack")
+	if not src then return end
+	local folder=Instance.new("Folder") folder.Name="Station keepers" folder.Parent=root
+	local list={}
+	for _,m in ipairs(timber:GetDescendants()) do
+		local k=m:IsA("Model") and KEEPERS[m.Name]
+		local f=k and m:FindFirstChild("Foundation")
+		local counter=f and m:FindFirstChild("Service counter")
+		if counter then
+			local npc=src:Clone()
+			for _,d in ipairs(npc:GetDescendants()) do if d:IsA("LuaSourceContainer") then d:Destroy() end end
+			for _,d in ipairs(npc:GetChildren()) do
+				if d:IsA("Shirt") or d:IsA("Pants") or d:IsA("BodyColors") or d:IsA("ShirtGraphic") then d:Destroy() end
+			end
+			npc.Name=k[1]
+			for _,p in ipairs(npc:GetChildren()) do
+				if p:IsA("BasePart") then
+					if p.Name:find("Torso") or p.Name:find("Arm") then p.Color=k[3]
+					elseif p.Name:find("Leg") or p.Name:find("Foot") then p.Color=k[4] end
+				end
+			end
+			local hum=npc:FindFirstChildOfClass("Humanoid")
+			hum.DisplayDistanceType=Enum.HumanoidDisplayDistanceType.None
+			hum.HealthDisplayType=Enum.HumanoidHealthDisplayType.AlwaysOff
+			hum.BreakJointsOnDeath=false
+			hum:SetStateEnabled(Enum.HumanoidStateType.Dead,false)
+			for _,p in ipairs(npc:GetDescendants()) do
+				if p:IsA("BasePart") then p.CanCollide=false p.CanTouch=false p.CanQuery=false p.Massless=true p.Anchored=false p.CastShadow=true end
+			end
+			local rootPart=npc:FindFirstChild("HumanoidRootPart")
+			rootPart.Anchored=true
+			if k[5] then
+				local lantern=ServerStorage:FindFirstChild("ProfessionalArtAssets") and ServerStorage.ProfessionalArtAssets:FindFirstChild("Lantern")
+				local hand=npc:FindFirstChild("LeftHand")
+				if lantern and hand then
+					local l=lantern:Clone()
+					l.Size=V(.8,1.5,.8) l.Anchored=false l.CanCollide=false l.CanQuery=false l.CanTouch=false l.Massless=true
+					l.CFrame=hand.CFrame*CF(0,-.95,0)
+					local w=Instance.new("WeldConstraint") w.Part0=hand w.Part1=l w.Parent=l
+					l.Name="Lantern" l.Parent=npc
+				end
+			end
+			-- Beside the counter, level with it, facing the customer side (local -Z of the foundation).
+			local top=f.CFrame*CF(0,f.Size.Y/2,0)
+			local co=f.CFrame:PointToObjectSpace(counter.Position)
+			local at=(top*CF(counter.Size.X/2+2.2,0,co.Z)).Position
+			local facing=f.CFrame.LookVector
+			npc:PivotTo(CFrame.lookAt(at,at+facing))
+			local box,size=npc:GetBoundingBox()
+			npc:PivotTo(npc:GetPivot()+V(0,at.Y-(box.Position.Y-size.Y/2),0))
+			npc:SetAttribute("HavenNPC",m.Name)
+			npc.Parent=folder
+			plate(npc:FindFirstChild("Head"),k[1],k[2])
+			local animator=hum:FindFirstChildOfClass("Animator") or Instance.new("Animator",hum)
+			local tracks={}
+			for name,id in pairs(ANIM) do
+				local a=Instance.new("Animation") a.AnimationId=id
+				local ok,track=pcall(function() return animator:LoadAnimation(a) end)
+				if ok then tracks[name]=track end
+			end
+			if tracks.Idle then tracks.Idle.Looped=true tracks.Idle:Play(.3) end
+			table.insert(list,{Root=rootPart,At=rootPart.Position,Home=rootPart.CFrame,Tracks=tracks,Last=0,Greeted={}})
+			stats.Keepers+=1
+		end
+	end
+	-- One shared 4 Hz loop for every keeper: turn toward the nearest player within 18 studs, wave now and then.
+	local Players=game:GetService("Players")
+	task.spawn(function()
+		while folder.Parent do
+			task.wait(.25)
+			local now=os.clock()
+			for _,k in ipairs(list) do
+				local best,dist=nil,18
+				for _,pl in ipairs(Players:GetPlayers()) do
+					local r=pl.Character and pl.Character:FindFirstChild("HumanoidRootPart")
+					if r then local d=(r.Position-k.At).Magnitude if d<dist then best,dist=pl,d end end
+				end
+				local target=k.Home
+				if best then
+					local p=best.Character.HumanoidRootPart.Position
+					local flat=V(p.X,k.At.Y,p.Z)
+					if (flat-k.At).Magnitude>1 then target=CFrame.lookAt(k.At,flat) end
+					if dist<14 and k.Tracks.Wave and now-k.Last>9 and (k.Greeted[best] or 0)<now-25 then
+						k.Last=now k.Greeted[best]=now k.Tracks.Wave:Play(.2)
+					end
+				end
+				k.Root.CFrame=k.Root.CFrame:Lerp(target,.35)
+			end
+		end
+	end)
+end
+
+-- M1-B 6. Old counter labels: the Haven Guild card replaces "Interact"; "Reserved" counters say nothing.
+local function counterLabels(timber,stats)
+	for _,m in ipairs(timber:GetDescendants()) do
+		if m:IsA("BillboardGui") and m.Name=="Navigation" and m.Parent and m.Parent.Name=="Service counter" then
+			m.Enabled=false
+			stats.LabelsRetired+=1
+		end
+	end
+end
+
+-- M1-B 7. Signboards: Timber signs were one-sided, so players arriving from the other side saw a dark
+-- slab. The face is mirrored onto the back. Two signs that stood in front of a station counter move aside.
+local SIGN_MOVES={["Collectors' Row sign"]=V(-186,0,-3028),["Improve your blade sign"]=V(10,0,-3020)}
+local function signs(active,stats)
+	local pkg=active:FindFirstChild("TimberHaven")
+	if not pkg then return end
+	for _,g in ipairs(pkg:GetDescendants()) do
+		if g:IsA("SurfaceGui") and g.Face==Enum.NormalId.Front and g.Parent and g.Parent.Name=="Signboard"
+			and not g.Parent:FindFirstChild(g.Name.."_Back") then
+			local back=g:Clone()
+			back.Name=g.Name.."_Back" back.Face=Enum.NormalId.Back back.Parent=g.Parent
+			stats.SignsTwoSided+=1
+		end
+	end
+	for name,to in pairs(SIGN_MOVES) do
+		local s=pkg:FindFirstChild(name,true)
+		if s and s:IsA("Model") then
+			local p=s:GetPivot()
+			s:PivotTo(CF(to.X,p.Position.Y,to.Z)*(p-p.Position))
+			stats.SignsMoved+=1
+		end
+	end
+end
+
 function M.Dress(active)
 	local b=bank()
-	local stats={Buildings=0,Props=0,Swapped=0,Vignettes=0}
+	local stats={Buildings=0,Props=0,Swapped=0,Vignettes=0,Recolored=0,Horizon=0,RimRocks=0,Keepers=0,LabelsRetired=0,SignsTwoSided=0,SignsMoved=0,Gateways=0,CliffsRetired=0}
 	local pkg=active:FindFirstChild("TimberHaven")
 	local timber=pkg and pkg:FindFirstChild("TimberHaven")
 	assert(timber,"Timber Haven package not active")
@@ -173,6 +517,16 @@ function M.Dress(active)
 	end
 	local well=b.Buildings:FindFirstChild("building_well_blue")
 	if well then put(root,well,CF(0,.4,-3088),7,true,"Crafters' Well") end
+	if polishOn() then
+		legacy(root,b,active,stats)
+		gateways(root,b,timber,stats)
+		stones(timber,stats)
+		horizon(active,stats)
+		rim(root,b,timber,stats)
+		keepers(root,timber,stats)
+		counterLabels(timber,stats)
+		signs(active,stats)
+	end
 	for k,v in pairs(stats) do root:SetAttribute(k,v) end
 	root.Parent=active
 	return stats

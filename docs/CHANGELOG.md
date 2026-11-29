@@ -2,6 +2,16 @@
 
 Newest first. Place versions refer to Roblox saved versions.
 
+## 2026-11-29 — M1-B Timber Haven professional polish (DEV PLACE ONLY, v132)
+- Checkpoint **v121**; result **v132**. Switch: `Workspace.BladeHavenPolish = "m1b"`. Rollback: `ServerStorage.PolishRollback`. Details: `docs/makeover/M1_B_POLISH_RESULTS.md`.
+- **Fixed (M1-A regression):** 13 of 14 Style A tree templates had layout offsets, so crowns were drawn up to ~140 studs from their hitboxes. Template pivots now sit on the trunk base; all 1,200 crowns are within 1.7 studs.
+- **Fixed (pre-existing):** the Log Market counter (`OpenPanel = "Market"`) opened nothing; `ExtrasController` now accepts it.
+- Seven stations face their approach; two signs moved off counters; 16 signs two-sided; Records Lodge row; 56 dark rim blocks replaced by 84 KayKit rocks; 35 legacy/primitive recolours; Portal Cliffs gateway walls; Woodland Valley horizon graded.
+- Eight station keepers (Ranger Wren pattern). INTERACT labels retired. Own VIP/SAPLING overhead hidden. Emerald buttons. Strength labels decluttered.
+- Panels fit between HUD and RollBar; long list pages scroll; on phones an overlapping dock folds away.
+- Rainbow trees show five hue lobes (client-only). Epic+ trees carry rarity motes. `Pine_Rare` rebuilt from KayKit `Tree_2_A`: forest crowns 703,554 → 624,096 tris.
+- No gameplay, reward, inventory or save-format changes. No uploads. Production untouched.
+
 ## 2026-11-29 — M1-A KayKit Style A in Timber Haven (DEV PLACE ONLY, v121)
 - Checkpoint **v115**; result **v121**. Switch: `Workspace.BladeStyleA = "m1a"`. Rollback: `ServerStorage.StyleARollback`.
 - Uploaded BF_StyleA_Forest `73726476288726`, BF_StyleA_Village `119167768377579`, BF_StyleA_Resources `113951786971731` (CC0 KayKit, owner-approved, moderation Approved).

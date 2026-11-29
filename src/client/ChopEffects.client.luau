@@ -110,6 +110,7 @@ local function tierOf(tree)
 	if order >= 3 then return 2 end -- Rare, Epic
 	return 3 -- Common, Uncommon
 end
+local POLISH = workspace:GetAttribute("BladeHavenPolish") == "m1b" -- M1-B: calmer forest labels
 local TIER_CREATE = { 90, 52, 48 } -- create a tag inside this distance...
 local TIER_DROP = 12 -- ...and drop it beyond create + this (hysteresis)
 
@@ -121,6 +122,7 @@ local function makeTag(tree)
 	local rdef = Config.RarityById[rarity]
 	local mut = Config.MutationById[tree:GetAttribute("Mutation") or ""]
 	local fancy = rarity ~= "Common" or mut ~= nil
+	if POLISH then fancy = mut ~= nil or (rdef and rdef.Order >= 3) end -- M1-B: no "UNCOMMON" banner clutter
 	local bb = Instance.new("BillboardGui")
 	bb.Name = "StrengthTag"
 	bb.Enabled = false -- the label pass decides
@@ -383,6 +385,7 @@ task.spawn(function()
 			local now = os.clock()
 			local pos = root.Position
 			local cap = isCompact() and 16 or 24
+			if POLISH then cap = isCompact() and 8 or 12 end
 			local rx0, ry0, rx1, ry1, rdepth = charRect(char, root)
 			local ordinary, show = {}, {}
 			local hidden, t1 = 0, 0
@@ -396,7 +399,10 @@ task.spawn(function()
 					if t.Tier == 1 then
 						eligible = d <= 90 + slack
 					elseif t.Tier == 2 then
-						eligible = d <= 48 + slack
+						eligible = d <= (POLISH and 36 or 48) + slack
+					elseif POLISH then
+						-- M1-B: Common/Uncommon tags only when they matter: locked (requirement) or just struck.
+						eligible = (t.Locked and d <= 36 + slack) or (struck and d <= 24 + slack)
 					else
 						eligible = d <= 24 + slack or ((t.Locked or struck) and d <= 48 + slack)
 					end

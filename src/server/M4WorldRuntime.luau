@@ -174,6 +174,11 @@ if professional and workspace:GetAttribute("BladeForestHorizons")=="v1" then
 	end)
 	if not success then warn("World horizons:", reason) end
 end
+if professional and workspace:GetAttribute("BladeStyleA")=="m1a" then
+	-- M1-B: turn stations toward their approach before any dressing reads their foundations.
+	local ok,reason=pcall(function() require(ServerStorage.HavenStyleA).Orient(active) end)
+	if not ok then warn("Style A orientation:",reason) end
+end
 -- Claude issue #1 makeover (visual only, reversible): clear Workspace.BladeHavenMakeover to disable.
 if workspace:GetAttribute("BladeHavenMakeover") then
 	local ok,reason=pcall(function() require(ServerStorage.HavenMakeover).Apply(active) end)

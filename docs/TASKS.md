@@ -8,6 +8,13 @@ Status: `[ ]` todo · `[~]` in progress · `[x]` done. Owner in brackets.
 - [x] Scripts exported from the backup (branch `p0/script-export`). [Claude]
 - [ ] Commit `src/` and verify that `rojo serve` round-trips with no diffs. [Claude]
 
+## M1-B Timber Haven polish (dev v132, branch `art/claude-premium-makeover`)
+- [x] Orientation, legacy scenery, rim/horizon, signs, keepers, UI fit/scroll/palette, Rainbow multicolour, rarity motes, tree pivot fix, Log Market fix, benchmarks. [Claude]
+- [ ] Owner review of `docs/makeover/M1_B_POLISH_RESULTS.md` and the `M1B_*` captures. [Owner]
+- [ ] Physical iPhone/Android test of Timber Haven (FPS, touch, panels). [Owner]
+- [ ] Locked-portal toast with a low-progress test profile. [Owner/Claude]
+- [ ] Decide on paid KayKit colour variants for stronger rarity hues; compact phone Upgrades cards. [Owner]
+
 ## M0 Foundations (dev v23, branch `m0/foundations`)
 - [x] Session-locked persistence, v4 migration plus backup, receipts, paid-random policy, analytics baseline. [Claude]
 - [ ] Owner review of `docs/m0/M0_FOUNDATIONS_RESULTS.md`. [Owner]

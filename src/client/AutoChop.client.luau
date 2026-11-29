@@ -32,6 +32,7 @@ gui.Parent = player:WaitForChild("PlayerGui")
 
 local OFF_BG, OFF_STROKE = Color3.fromRGB(110, 115, 125), Color3.fromRGB(60, 62, 70)
 local ON_BG, ON_STROKE = Color3.fromRGB(70, 200, 90), Color3.fromRGB(25, 110, 40)
+if workspace:GetAttribute("BladeHavenPolish") == "m1b" then ON_BG, ON_STROKE = Color3.fromRGB(70, 172, 96), Color3.fromRGB(30, 104, 60) end -- M1-B emerald
 
 local button = Instance.new("TextButton")
 button.Name = "AutoButton"
