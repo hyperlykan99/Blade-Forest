@@ -166,4 +166,4 @@ Branch `art/claude-premium-makeover`:
 - `2d91d36` editor claim
 - `8537224` M1-A preparation
 - `72af49f` re-claim
-- integration commit (SHA in `docs/LIVE_HANDOFF.md`)
+- `c3a3464` integration
