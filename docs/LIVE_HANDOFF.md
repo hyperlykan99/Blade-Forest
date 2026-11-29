@@ -1,7 +1,7 @@
 # Blade Forest — Live AI Handoff
 
 > **START HERE WHEN SWITCHING BETWEEN CLAUDE AND CODEX.**
-> **2026-11-29 · Claude M1-A preparation (MSI laptop).** KayKit packs downloaded and hash-verified, three GLBs built. **0 of 3 uploaded** (Studio upload-folder permission pending). No Studio edits; private dev still **v115**; editor released. See [M1-A import log](makeover/M1_A_ASSET_IMPORT.md).
+> **2026-11-29 · Claude M1-A preparation (MSI laptop).** KayKit packs downloaded and hash-verified, three GLBs built. **0 of 3 uploaded** (Studio upload-folder permission pending). No Studio edits; private dev still **v115**; editor released. See [M1-A import log](makeover/M1_A_ASSET_IMPORT.md). Handoff commit `8537224`. Handoff commit `8537224`.
 > **Claude — issue #1 premium makeover, M0 + first M1 slice (2026-11-23 00:30 PST).** Private **v113** saved; rollback checkpoint **v107**. Everything new is behind `Workspace.BladeHavenMakeover = "m1"`. Editor **released** in Edit mode. Upload batch **M1-A awaits owner approval**. See [M0/M1 results](makeover/M0_M1_RESULTS.md).
 > **Codex Teleport Validation and Island Horizons.** Private **v105** is cloud-saved. The editor is released in Edit mode. All eight single-client routes and the isolated rejoin passed. Two-client arrival and streaming disconnect remain unverified. See the [world handoff](world/WORLD_EDGE_RESULTS.md).
 > **Codex Professional Asset Rebuild.** The imported Kenney rebuild is active in private **v98**. Studio is in Edit mode and the editor is released. See the [rebuild results and Play captures](art/ART_REBUILD_RESULTS.md).

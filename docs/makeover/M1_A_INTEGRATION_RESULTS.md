@@ -33,3 +33,7 @@ Read-only code review this session confirmed how the swap plugs in without touch
 1. **Upload directory approval in Studio** (owner action, see above).
 2. Owner review of the Village composition note (4 fences + 17 props; no bridge or stage pieces are shortlisted).
 3. Carried over: physical-device testing, two-client travel checks, and the floating-label, panel-overlap and rare-tree-lighting issues from the 2026-11-29 audit.
+
+## Git
+
+- Branch `art/claude-premium-makeover`. Editor claim `2d91d36`; M1-A preparation and handoff `8537224` (pushed).
