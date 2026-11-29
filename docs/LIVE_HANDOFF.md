@@ -23,11 +23,11 @@
 | Project | Blade Forest |
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
-| Most recent documented place version | Private **v113** (Claude M1 slice). Rollback checkpoint v107. v106 was undocumented (cloud update `2026-11-23T00:57:54Z`). |
-| Active AI editor | None. Claude released after the M1 slice (2026-11-23 00:30 PST). Studio in Edit mode. |
+| Most recent documented place version | Private **v115** (no script changes since v113: all 113 live scripts match `art/claude-premium-makeover` @ 45ecfd7; v114–v115 are saves from opening the place on the new MSI laptop, cloud update `2026-11-29T21:13:10Z`). M1 rollback checkpoint v107. |
+| Active AI editor | **Claude** (M1-A KayKit upload and Timber Haven integration, claimed 2026-11-29 13:45 PST, MSI laptop, branch `art/claude-premium-makeover`) |
 | Last handoff author / time | Claude, issue #1 M0/M1 slice, 2026-11-23 00:30 PST. |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | None claimed. Issue #1 M1 is partly done; the Style A tree and building swap waits for owner approval of upload batch M1-A. |
+| Current task | **M1-A in progress** (owner approved 2026-11-29: upload BF_StyleA_Forest/Village/Resources, integrate into Timber Haven, private dev only). Starting point v115. |
 | Next action | Owner: approve or decline upload batch M1-A on issue #1. Then Claude finishes M1 (KayKit trees and stations) per [M0/M1 results §10](makeover/M0_M1_RESULTS.md). |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
