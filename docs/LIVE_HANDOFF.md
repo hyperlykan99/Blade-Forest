@@ -25,10 +25,10 @@
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
 | Most recent documented place version | Private **v121** (M1-A integration; cloud `updateTime` 2026-11-29T22:15:18Z). M1-A rollback checkpoint **v115**. v116–v120 are Team Create saves during play-tests. Earlier: v113 M1 slice, v107 M1 checkpoint. |
-| Active AI editor | None. Claude released 2026-11-29 ~14:20 PST after saving v121. Studio in Edit mode. |
+| Active AI editor | **Claude** (M1-B Timber Haven polish, claimed 2026-11-29 14:25 PST, MSI laptop, branch `art/claude-premium-makeover`) |
 | Last handoff author / time | Claude, M1-A upload and Timber Haven integration, 2026-11-29 ~14:20 PST (MSI laptop). |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | None claimed. **M1-A done (private dev):** 3/3 KayKit packages uploaded (Forest `73726476288726`, Village `119167768377579`, Resources `113951786971731`); 1,200/1,200 Timber trees, 14 buildings, props and resources integrated behind `Workspace.BladeStyleA = "m1a"`. See `docs/makeover/M1_A_INTEGRATION_RESULTS.md`. |
+| Current task | **M1-B in progress** (owner-authorized polish: orientation, legacy visuals, edges, UI, NPC keepers, tree/mutation polish, performance). Rollback checkpoint **v121**. |
 | Next action | Owner: review the M1-A captures, then test Timber Haven on a real phone (Style A crowns are ~3× the v98 triangle budget). Then Claude continues M1 Phase 8 (edges, Portal Cliffs, signs, keepers, Upgrades-panel overlap and lime buttons, billboard cleanup). |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
