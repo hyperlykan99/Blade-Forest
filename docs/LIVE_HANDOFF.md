@@ -25,10 +25,10 @@
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
 | Most recent documented place version | Private **v115**, unchanged this session (cloud `updateTime` 2026-11-29T21:13:10Z). No script changes since v113: all 113 live scripts match `art/claude-premium-makeover`. v114–v115 are saves from opening the place on the MSI laptop. M1 rollback checkpoint v107. |
-| Active AI editor | None. Claude released 2026-11-29 ~13:55 PST after the M1-A preparation session. Studio in Edit mode, no Studio edits made. |
+| Active AI editor | **Claude** (M1-A upload and Timber Haven integration, re-claimed 2026-11-29 13:55 PST after owner approved the upload folder and the Village composition; MSI laptop) |
 | Last handoff author / time | Claude, M1-A preparation, 2026-11-29 ~13:55 PST (MSI laptop). |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | None claimed. **M1-A partly done:** the three KayKit packs are downloaded and hash-verified, and the three GLB packages are built and validated (`docs/makeover/M1_A_ASSET_IMPORT.md`). **0 of 3 uploaded**: blocked by the Studio upload-directory permission. No integration yet (`docs/makeover/M1_A_INTEGRATION_RESULTS.md`). |
+| Current task | **M1-A in progress**: upload the three validated GLBs, quarantine, integrate into Timber Haven, test. Starting point v115. |
 | Next action | Owner: in Roblox Studio, **Assistant → Settings → MCP Permissions**, add `C:\Users\mario\Documents\HEX-Forge-Asset-Library\working\M1-A` to the approved upload directories. Then Claude uploads BF_StyleA_Forest / Village / Resources, records the asset IDs, and does the quarantine, comparison scene and Timber Haven integration per the integration plan. |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
