@@ -1,7 +1,7 @@
 # Blade Forest — Live AI Handoff
 
 > **START HERE WHEN SWITCHING BETWEEN CLAUDE AND CODEX.**
-> **2026-11-29 · Claude M1-B (MSI laptop).** Timber Haven polish behind `BladeHavenPolish = "m1b"`: station orientation, Style A rim/lodge/gateways, two-sided signs, 8 station keepers, panel fit + scrolling, emerald buttons, multicolour Rainbow, rarity motes. Also fixed two bugs: 13/14 Style A tree crowns were drawn away from their hitboxes (M1-A), and the Log Market counter opened nothing. Private **v132** saved; rollback **v121**; editor released. See [M1-B results](makeover/M1_B_POLISH_RESULTS.md).
+> **2026-11-29 · Claude M1-B (MSI laptop).** Timber Haven polish behind `BladeHavenPolish = "m1b"`: station orientation, Style A rim/lodge/gateways, two-sided signs, 8 station keepers, panel fit + scrolling, emerald buttons, multicolour Rainbow, rarity motes. Also fixed two bugs: 13/14 Style A tree crowns were drawn away from their hitboxes (M1-A), and the Log Market counter opened nothing. Private **v132** saved; rollback **v121**; editor released. See [M1-B results](makeover/M1_B_POLISH_RESULTS.md). Commit `5692bed`.
 > **2026-11-29 · Claude M1-A (MSI laptop).** 3/3 KayKit packages uploaded and integrated into Timber Haven (trees, 14 buildings, props) behind `BladeStyleA`. Private dev saved **v121**; checkpoint v115; editor released. See [M1-A results](makeover/M1_A_INTEGRATION_RESULTS.md). Commit `c3a3464`.
 > **Claude — issue #1 premium makeover, M0 + first M1 slice (2026-11-23 00:30 PST).** Private **v113** saved; rollback checkpoint **v107**. Everything new is behind `Workspace.BladeHavenMakeover = "m1"`. Editor **released** in Edit mode. Upload batch **M1-A awaits owner approval**. See [M0/M1 results](makeover/M0_M1_RESULTS.md).
 > **Codex Teleport Validation and Island Horizons.** Private **v105** is cloud-saved. The editor is released in Edit mode. All eight single-client routes and the isolated rejoin passed. Two-client arrival and streaming disconnect remain unverified. See the [world handoff](world/WORLD_EDGE_RESULTS.md).
@@ -96,7 +96,7 @@
 | AI | None, editor released (Claude, M1-B, 2026-11-29 ~15:20 PST) |
 | Task | M1-B Timber Haven professional polish (complete) |
 | Private place | `103379930563763` / `10777797608`. **v132**, Edit mode. `BladeForestQAProfile` cleared. Switches: `BladeHavenMakeover=m1`, `BladeStyleA=m1a`, `BladeHavenPolish=m1b`. |
-| Git branch | `art/claude-premium-makeover` |
+| Git branch | `art/claude-premium-makeover` @ `5692bed` (implementation) |
 | Rollback | Private **v121**, or clear `BladeHavenPolish` and restart, or `ServerStorage.PolishRollback` (`*_PreM1B` scripts, `StyleATrees_PreM1B`, `StyleA_Pine_Rare_PreM1B`). |
 | Validation | Play on one client with the QA profile: arrival, 7 station prompts, chopping/falling/regrowth, 4 mutations, leaderboards, Timber↔Frostbound and Timber↔Crystal both ways, quests, iPhone XR emulator layout, foreground Studio benchmarks. |
 | Open checks | Physical phone FPS/touch, locked-portal toast with a low-progress profile, multi-client. |

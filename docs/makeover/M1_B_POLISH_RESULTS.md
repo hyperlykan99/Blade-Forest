@@ -4,7 +4,7 @@
 **Dev place:** `103379930563763` / universe `10777797608` (private). **Production `73142469975141` was not opened, edited or published.**
 **Baseline:** implementation `c3a3464`, private **v121** (M1-A). **Result:** private **v132** (saved 2026-11-29, notes "M1-B Timber Haven polish (BladeHavenPolish=m1b)").
 **Switch:** `Workspace.BladeHavenPolish = "m1b"` (server start). Clear it and restart to get the M1-A look back; `BladeStyleA = "m1a"` and `BladeHavenMakeover = "m1"` are unchanged.
-**Implementation commit:** recorded in `docs/LIVE_HANDOFF.md` (the commit that adds this file).
+**Implementation commit:** `5692bed` (full: see `git log`; branch `art/claude-premium-makeover`).
 
 No gameplay progression, reward formula, inventory or DataStore format was changed. Trading and paid gifting stay off (`M7Flags` `TradeExecution=false`, `PaidGifting=false`). Every test ran on the isolated QA profile (`BladeForestQAProfile`, namespace `BF_QA1_`), which was cleared before the save.
 
