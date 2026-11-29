@@ -37,6 +37,11 @@ if workspace:GetAttribute("BladeTimberArt")=="v1" then
 		local treeArt=require(ServerStorage.TimberVisuals)
 		local assets=ServerStorage:FindFirstChild("TimberArtAssets")
 		local crowns={}
+		if professional and workspace:GetAttribute("BladeStyleA")=="m1a" then
+			-- Claude M1-A (reversible): Style A KayKit crowns for the Timber tree types. Clear BladeStyleA to disable.
+			local swapped,why=pcall(function() return require(ServerStorage.HavenStyleA).Trees(professional) end)
+			if not swapped then warn("Style A trees:",why) end
+		end
 		if professional then
 			crowns=professional.Templates
 			artStyle=professional.Apply
@@ -173,6 +178,10 @@ end
 if workspace:GetAttribute("BladeHavenMakeover") then
 	local ok,reason=pcall(function() require(ServerStorage.HavenMakeover).Apply(active) end)
 	if not ok then warn("Haven makeover:",reason) end
+end
+if professional and workspace:GetAttribute("BladeStyleA")=="m1a" then
+	local ok,reason=pcall(function() require(ServerStorage.HavenStyleA).Dress(active) end)
+	if not ok then warn("Style A dressing:",reason) end
 end
 runtime.Active=true
 return runtime

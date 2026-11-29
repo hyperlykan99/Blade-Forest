@@ -2,6 +2,12 @@
 
 Newest first. Place versions refer to Roblox saved versions.
 
+## 2026-11-29 — M1-A KayKit Style A in Timber Haven (DEV PLACE ONLY, v121)
+- Checkpoint **v115**; result **v121**. Switch: `Workspace.BladeStyleA = "m1a"`. Rollback: `ServerStorage.StyleARollback`.
+- Uploaded BF_StyleA_Forest `73726476288726`, BF_StyleA_Village `119167768377579`, BF_StyleA_Resources `113951786971731` (CC0 KayKit, owner-approved, moderation Approved).
+- New `HavenStyleA` module and `StyleAAssets` bank: Style A crowns for all 14 Timber tree types (1,200 trees); KayKit buildings for 14 stations and camps, behind the open counters; props, resources, 17 decoration swaps, trailhead vignettes, plaza well.
+- Play-tested on one client with the isolated QA profile: stations (E opened Upgrades), chopping (+1,675 Logs), falling trees, regrowth (34/34 Style A), mutations, Timber↔Crystal portals. Device performance not measured; crowns are ~3× the v98 triangle budget.
+
 ## 2026-11-29 — M1-A preparation (no Studio changes)
 - Downloaded the three free KayKit packs from kaylousberg.itch.io on the MSI laptop. Archives and all 2,580 files match the vault SHA-256 records. CC0 licence verified.
 - Built and validated `BF_StyleA_Forest` (44), `BF_StyleA_Village` (36), `BF_StyleA_Resources` (10) GLBs with `tools/makeover/build_m1a.py`.

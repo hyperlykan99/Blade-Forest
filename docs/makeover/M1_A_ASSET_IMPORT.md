@@ -13,10 +13,12 @@
 | Reconstruct the 44 / 36 / 10 member lists from the approved shortlist | ✅ Done, all 90 members on the shortlist, no duplicates |
 | Build the three GLB packages | ✅ Done |
 | Validate geometry, normals, UVs, textures, dependencies | ✅ Done (no failures) |
-| **Upload to Roblox** | ❌ **Not done.** Blocked: the upload folder is not approved in Studio's MCP Permissions |
-| Import into dev place quarantine, comparison scene, integration | ❌ Not started (depends on the upload) |
+| **Upload to Roblox** | ✅ **Done 2026-11-29**, 3/3 approved by Roblox moderation (see §5) |
+| Import into the private dev place quarantine and inspect | ✅ Done (`ServerStorage.M1AQuarantine`, 0 scripts) |
+| Runtime asset bank | ✅ `ServerStorage.StyleAAssets` (Verified) |
+| Integration | ✅ See [M1_A_INTEGRATION_RESULTS.md](M1_A_INTEGRATION_RESULTS.md) |
 
-**No Roblox asset IDs exist yet.** Nothing was uploaded, and nothing was added to the private dev place.
+**Owner approvals (2026-11-29):** the three uploads, and the Village composition adjustment (4 fences + 17 props, shortlist assets only).
 
 ## 1. Sources (official creator pages, Kay Lousberg, itch.io)
 
@@ -177,11 +179,31 @@ File `BF_StyleA_Resources.glb`, 478,944 bytes, SHA-256 `1c906ad9786e1b39d1a3cacf
 | 10 | `883724c44118` | Gold_Nuggets | reward | 360 | 1 | 0.929 × 0.475 × 0.85 |
 
 
-## 5. Upload attempt (failed, permission)
+## 5. Upload results
 
-- Target: Open Cloud `POST /assets/v1/assets`, `assetType` Model, creator user **394034825** (confirmed as both the place owner and the Studio user).
-- Result for `BF_StyleA_Forest.glb`, tried twice: refused by Studio before any request reached Roblox: *the file is not inside a directory approved for uploads*.
-- Village and Resources were not attempted, since they are in the same folder.
-- The folder was not moved or copied to work around the check.
+The first two attempts were refused by Studio because the upload folder was not approved. Studio's MCP Permissions listed `C:/Windows/System32` instead. The owner corrected the approved directory, and the uploads then succeeded:
 
-**To unblock:** in Roblox Studio, open **Assistant → Settings → MCP Permissions** and add `C:\Users\mario\Documents\HEX-Forge-Asset-Library\working\M1-A` to the approved upload directories. Then upload A, B and C, and record the returned asset IDs here.
+| Package | Roblox asset ID | Type | Creator | Moderation | Revision time (UTC) |
+|---|---|---|---|---|---|
+| BF_StyleA_Forest | **73726476288726** | Model | user 394034825 | Approved | 2026-11-29T21:56:18Z |
+| BF_StyleA_Village | **119167768377579** | Model | user 394034825 | Approved | 2026-11-29T21:56:27Z |
+| BF_StyleA_Resources | **113951786971731** | Model | user 394034825 | Approved | 2026-11-29T21:56:24Z |
+
+Open Cloud reports `isPublished: true`, which for a Model means it exists in the owner's inventory. Creator Store distribution was not requested.
+
+## 6. Quarantine inspection (private dev place)
+
+Imported with `GetObjects` into `ServerStorage.M1AQuarantine` (kept as the import record):
+
+| Package | Members | MeshParts | Untextured | Missing mesh | Scripts | Other classes |
+|---|---:|---:|---:|---:|---:|---|
+| Forest | 44 | 44 | 0 | 0 | 0 | none (Model only) |
+| Village | 36 | 45 | 0 | 0 | 0 | none |
+| Resources | 10 | 10 | 0 | 0 | 0 | none |
+
+- **Scale:** imported 1 metre = 1 stud, so all members are scaled during integration.
+- **Orientation:** Y up; building fronts face −Z, the same side as the station counters.
+- **Pivots:** at the source origin (trunk base for trees).
+- **Imported defaults:** parts came in unanchored with collision on. The runtime bank sets them anchored, with no touch, and collision only where stated.
+
+The 14 tree templates were baked with a `SurfaceAppearance` tint per rarity, then rebuilt as fresh Models at base scale 1. Without that rebuild, the existing tree code's absolute `ScaleTo` shrank the crowns back to their 1-metre size; this was found in Play and fixed.

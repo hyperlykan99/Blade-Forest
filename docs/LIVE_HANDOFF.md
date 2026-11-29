@@ -1,7 +1,7 @@
 # Blade Forest — Live AI Handoff
 
 > **START HERE WHEN SWITCHING BETWEEN CLAUDE AND CODEX.**
-> **2026-11-29 · Claude M1-A preparation (MSI laptop).** KayKit packs downloaded and hash-verified, three GLBs built. **0 of 3 uploaded** (Studio upload-folder permission pending). No Studio edits; private dev still **v115**; editor released. See [M1-A import log](makeover/M1_A_ASSET_IMPORT.md). Handoff commit `8537224`. Handoff commit `8537224`.
+> **2026-11-29 · Claude M1-A (MSI laptop).** 3/3 KayKit packages uploaded and integrated into Timber Haven (trees, 14 buildings, props) behind `BladeStyleA`. Private dev saved **v121**; checkpoint v115; editor released. See [M1-A results](makeover/M1_A_INTEGRATION_RESULTS.md).
 > **Claude — issue #1 premium makeover, M0 + first M1 slice (2026-11-23 00:30 PST).** Private **v113** saved; rollback checkpoint **v107**. Everything new is behind `Workspace.BladeHavenMakeover = "m1"`. Editor **released** in Edit mode. Upload batch **M1-A awaits owner approval**. See [M0/M1 results](makeover/M0_M1_RESULTS.md).
 > **Codex Teleport Validation and Island Horizons.** Private **v105** is cloud-saved. The editor is released in Edit mode. All eight single-client routes and the isolated rejoin passed. Two-client arrival and streaming disconnect remain unverified. See the [world handoff](world/WORLD_EDGE_RESULTS.md).
 > **Codex Professional Asset Rebuild.** The imported Kenney rebuild is active in private **v98**. Studio is in Edit mode and the editor is released. See the [rebuild results and Play captures](art/ART_REBUILD_RESULTS.md).
@@ -24,12 +24,12 @@
 | Project | Blade Forest |
 | Repository | `hyperlykan99/Blade-Forest` (`main`) |
 | Roblox place | **Production:** `73142469975141` / universe `10777481912` (Team Create, group 76836496, PUBLIC). **Dev:** `103379930563763` / universe `10777797608` (PRIVATE, personal) |
-| Most recent documented place version | Private **v115**, unchanged this session (cloud `updateTime` 2026-11-29T21:13:10Z). No script changes since v113: all 113 live scripts match `art/claude-premium-makeover`. v114–v115 are saves from opening the place on the MSI laptop. M1 rollback checkpoint v107. |
-| Active AI editor | **Claude** (M1-A upload and Timber Haven integration, re-claimed 2026-11-29 13:55 PST after owner approved the upload folder and the Village composition; MSI laptop) |
-| Last handoff author / time | Claude, M1-A preparation, 2026-11-29 ~13:55 PST (MSI laptop). |
+| Most recent documented place version | Private **v121** (M1-A integration; cloud `updateTime` 2026-11-29T22:15:18Z). M1-A rollback checkpoint **v115**. v116–v120 are Team Create saves during play-tests. Earlier: v113 M1 slice, v107 M1 checkpoint. |
+| Active AI editor | None. Claude released 2026-11-29 ~14:20 PST after saving v121. Studio in Edit mode. |
+| Last handoff author / time | Claude, M1-A upload and Timber Haven integration, 2026-11-29 ~14:20 PST (MSI laptop). |
 | Last confirmed gameplay edit | QA v75. The visual overhaul retained M0–M8 gameplay and existing travel, damage and reward rules. |
-| Current task | **M1-A in progress**: upload the three validated GLBs, quarantine, integrate into Timber Haven, test. Starting point v115. |
-| Next action | Owner: in Roblox Studio, **Assistant → Settings → MCP Permissions**, add `C:\Users\mario\Documents\HEX-Forge-Asset-Library\working\M1-A` to the approved upload directories. Then Claude uploads BF_StyleA_Forest / Village / Resources, records the asset IDs, and does the quarantine, comparison scene and Timber Haven integration per the integration plan. |
+| Current task | None claimed. **M1-A done (private dev):** 3/3 KayKit packages uploaded (Forest `73726476288726`, Village `119167768377579`, Resources `113951786971731`); 1,200/1,200 Timber trees, 14 buildings, props and resources integrated behind `Workspace.BladeStyleA = "m1a"`. See `docs/makeover/M1_A_INTEGRATION_RESULTS.md`. |
+| Next action | Owner: review the M1-A captures, then test Timber Haven on a real phone (Style A crowns are ~3× the v98 triangle budget). Then Claude continues M1 Phase 8 (edges, Portal Cliffs, signs, keepers, Upgrades-panel overlap and lime buttons, billboard cleanup). |
 | Code source of truth | Private v105 uses `world/teleports-and-infinite-horizons` implementation `429f541e199a4cf85f4ecd618b6afaae4c876caf`, recorded as `Workspace.WorldHorizonDevBuild`. The v98 professional art build remains installed. |
 | Documentation source of truth | GitHub `docs/` |
 | Working scripts in GitHub? | **Yes, on branches, not `main`.** `p0/script-export` (34-script baseline) → `p1a/island-prototype` → `p1a/m1-arrival-slot-fix` → `p1b2/crystal-wilds` @ `0fc997d` (35 scripts; BladeConfig + WorldServer changed) → `p1b2r/dense-forest` @ `a893300` (no script changes) → `p1b2r/camera-visibility-fix` (ChopEffects changed). Design branches: `proposal/p1b2-dense-forest` @ `63937f9`, `proposal/p1b2r-camera-visibility` @ `49e6e81` |
